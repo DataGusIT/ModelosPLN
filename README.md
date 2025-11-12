@@ -3,8 +3,8 @@
 > Página web estática e responsiva que fornece pacotes de documentos (currículos e contratos) para que os usuários possam testar a ferramenta principal de análise com IA.
 
 [![Status](https://img.shields.io/badge/Status-Concluído-success)](https://modelos-pln.vercel.app/)
-[![HTML5](https://img.shields.io/badge/HTML5-E65120?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
+[![HTML5](https://img.shields.io/badge/HTML5-E65120)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
 [![License](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE)
 
 ## Sobre o Projeto
@@ -24,7 +24,7 @@ O principal propósito é fornecer dados de teste prontos, permitindo que qualqu
 
 | Página Principal |
 | :--------------: |
-| ![Página de Modelos](link-para-sua-imagem-aqui) |
+| <img width="1895" height="1078" alt="Image" src="https://github.com/user-attachments/assets/430c9744-2b40-4054-8a9e-2905362f7051" /> |
 
 ## Tecnologias
 
